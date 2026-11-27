@@ -1,0 +1,16 @@
+# Decoded audio produced by the scripts
+output_lvl*.wav
+*.aac
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
